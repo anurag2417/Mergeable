@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mergeable</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+<header><div class="wrap"><h1>Mergeable</h1><p>Find developers and share projects.</p></div></header>
+<main class="wrap">
+    <p class="notice">Data is stored in memory and will disappear when the application stops. This demo has no authentication; do not enter sensitive information.</p>
+    <div id="message" role="status" aria-live="polite"></div>
+    <section>
+        <h2>Developers</h2>
+        <form id="developer-search" class="search">
+            <label>Skill <input name="skill" placeholder="e.g. Java"></label>
+            <label>Name <input name="name" placeholder="Optional"></label>
+            <button>Search</button><button type="button" id="developers-all" class="secondary">Show all</button>
+        </form>
+        <div id="developers" class="cards"></div>
+        <details><summary>Add a developer</summary>
+            <form id="developer-form" class="form-grid">
+                <label>Name <input name="name" required></label>
+                <label>Email <input name="email" type="email" required></label>
+                <label>Phone <input name="phoneNumber" required></label>
+                <label>Skills <input name="skills" placeholder="Java, Python"></label>
+                <label class="wide">Bio <textarea name="bio" required></textarea></label>
+                <button>Add developer</button>
+            </form>
+        </details>
+    </section>
+    <section>
+        <h2>Projects</h2>
+        <form id="project-search" class="search">
+            <label>Skill <input name="skill" placeholder="e.g. Java"></label>
+            <label>Developer ID <input name="developerId" type="number" min="1" placeholder="Optional"></label>
+            <button>Search</button><button type="button" id="projects-all" class="secondary">Show all</button>
+        </form>
+        <p class="hint">Search by skill or developer ID, not both.</p>
+        <div id="projects" class="cards"></div>
+        <details id="project-details"><summary>Add or edit a project</summary>
+            <form id="project-form" class="form-grid">
+                <input type="hidden" name="projectId">
+                <label>Title <input name="projectTitle" required></label>
+                <label>Owner ID <input name="ownerId" type="number" min="1" required></label>
+                <label>Skills <input name="skills" placeholder="Java, Python"></label>
+                <label>Member IDs <input name="members" placeholder="1, 2"></label>
+                <label class="wide">GitHub URL <input name="githubUrl" type="url"></label>
+                <label class="wide">Description <textarea name="description"></textarea></label>
+                <div><button id="project-submit">Add project</button> <button type="button" id="project-cancel" class="secondary">Clear</button></div>
+            </form>
+        </details>
+    </section>
+</main>
+</body>
+</html>

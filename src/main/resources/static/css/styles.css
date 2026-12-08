@@ -1,0 +1,24 @@
+:root { font-family: system-ui, sans-serif; color: #17243b; background: #f3f6fa; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #173a68; color: white; padding: 1.5rem 0; }
+header h1, header p { margin: 0 0 .4rem; }
+.wrap { max-width: 1000px; margin: auto; padding: 0 1rem; }
+section { background: white; padding: 1.5rem; border-radius: .7rem; margin: 1.5rem 0; box-shadow: 0 2px 12px #17243b12; }
+.notice, .hint { color: #526179; }
+.notice { background: #fff7dd; padding: .8rem; border-radius: .4rem; }
+.search, .form-grid { display: flex; flex-wrap: wrap; gap: .8rem; align-items: end; }
+label { display: grid; gap: .3rem; flex: 1 1 200px; font-size: .9rem; font-weight: 600; }
+input, textarea, button { font: inherit; border-radius: .35rem; padding: .55rem; }
+input, textarea { border: 1px solid #aeb9c8; width: 100%; }
+textarea { min-height: 75px; resize: vertical; }
+button { cursor: pointer; border: 1px solid #245b9b; background: #245b9b; color: white; }
+button.secondary { background: white; color: #245b9b; }
+.wide { flex-basis: 100%; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: .8rem; margin: 1rem 0; }
+.card { border: 1px solid #dce3ed; border-radius: .4rem; padding: 1rem; overflow-wrap: anywhere; }
+.card h3 { margin: 0 0 .5rem; }
+.card p { margin: .4rem 0; }
+details { border-top: 1px solid #dce3ed; padding-top: 1rem; }
+summary { cursor: pointer; font-weight: 600; margin-bottom: 1rem; }
+#message:not(:empty) { padding: .8rem; background: #e7f2ff; border-radius: .4rem; }
